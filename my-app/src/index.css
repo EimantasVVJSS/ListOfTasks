@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  background-color: #22A68A;
+}
+
+.container1 {
+  display: flex;
+  margin: auto;
+  margin-top: 6rem;
+  
+  height: 8rem;
+  width: 44rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+input {
+  margin:auto;
+  margin-left: 20px;
+  padding: 5px;
+  height: 30px;
+  width: 29rem;
+  border: #22A68A solid 3px;
+  border-radius: 5px;
+  font-size: 17px;
+  
+}
+
+button {
+  margin: auto;
+  height: 50px;
+  width: 5rem;
+  background-color: #22A68A;
+  border: #22A68A solid 3px;
+  text-decoration: inherit;
+  border-radius: 5px;
+}
+
+
+a {
+  text-decoration: inherit;
+  color: white;
+}
+
+/* container2 */
+
+.container2 {
+  display: flex;
+  margin: auto;
+  margin-top: 6rem;
+  padding-top: 2rem;
+
+  height: 28rem;
+  width: 44rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+h2 {
+  color: #22A68A;
+  font-weight: 700;
+  }
+
+ul {
+  padding-top: 20px;
+  padding-left: 40px  ;
+  
+}
+
+li {
+  padding-left: 40px ;
+  text-decoration: dotted;
+  text-decoration-color : #22A68A;
+  font-size: 20px;
+}
+
+ul {
+  list-style: none; /* Remove default bullets */
+}
+
+ul li::before {
+  content: "• "; /* Create custom bullet */
+  color: #22A68A;    /* Bullet color */
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+
+.container2buttons {
+  display: flex;
+  flex-direction: row;
+  margin: auto;
+  margin-top: 23rem;
+  margin-left: -6rem;
+  gap: 8rem;
+  color: white;
+  
+}
+
+.button2 {
+  box-shadow: rgb(147, 147, 147) 0px 10px 0px 0px;
+  border-radius: 10px;
+}
